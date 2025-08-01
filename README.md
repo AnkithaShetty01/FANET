@@ -1,4 +1,4 @@
 # FANET
 Author name - Ankitha Shetty
 <br>
-Networking Project
+Computer Networking Project
